@@ -585,15 +585,17 @@ export default function Home() {
         </div>
 
         <div className="services-block" id="services">
-          <h2 className="services-title">OUR SERVICES</h2>
-          <div className="services-grid services-tiles">
-            {SERVICES.map((s) => (
-              <div className="service-item" key={s.label}>
-                <span className="service-icon">{s.icon}</span>
-                <span className="service-label">{s.label}</span>
-              </div>
-            ))}
+    <h2 className="services-title">OUR SERVICES</h2>
+    <div className="services-grid services-tiles">
+      {SERVICES.map((s) => (
+        <div className="service-card" key={s.label}>
+          <div className="icon-box">
+            {s.icon}
           </div>
+          <span className="service-title">{s.label}</span>
+        </div>
+      ))}
+    </div>
         </div>
       </section>
 
