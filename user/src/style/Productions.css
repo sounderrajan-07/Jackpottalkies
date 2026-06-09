@@ -1,0 +1,196 @@
+/* PRODUCTIONS PAGE */
+.productions-page {
+  min-height: 100vh;
+  background: #080606;
+  color: #e2ddd7;
+}
+
+/* Hero Section */
+.prod-hero {
+  background: linear-gradient(135deg, rgba(197, 155, 74, 0.1), rgba(0, 0, 0, 0.5));
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 110px 6% 60px;
+  margin-top: 68px;
+}
+
+.prod-hero-inner {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.prod-eyebrow {
+  color: #c59b4a;
+  font-family: 'Outfit', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+}
+
+.prod-hero h1 {
+  font-family: 'Outfit', sans-serif;
+  font-size: clamp(40px, 5vw, 64px);
+  font-weight: 900;
+  color: #fff;
+  margin: 0;
+}
+
+/* Tabs & Grid Section */
+.prod-section {
+  padding: 60px 6%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.prod-tabs {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 48px;
+  flex-wrap: wrap;
+}
+
+.tab-btn {
+  padding: 8px 20px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: transparent;
+  color: #c8c1b8;
+  font-family: 'Outfit', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.tab-btn:hover {
+  border-color: #c59b4a;
+  color: #c59b4a;
+}
+
+.tab-btn.active {
+  background: #c59b4a;
+  color: #0b0b0b;
+  border-color: #c59b4a;
+}
+
+/* Productions Grid */
+.prod-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.prod-card {
+  cursor: pointer;
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.prod-card:hover {
+  transform: translateY(-8px);
+}
+
+.prod-thumb {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  aspect-ratio: 3 / 4;
+  margin-bottom: 14px;
+  background: #0a0808;
+}
+
+.prod-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.prod-card:hover .prod-thumb img {
+  transform: scale(1.08);
+}
+
+.prod-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+.prod-card:hover .prod-overlay {
+  opacity: 1;
+}
+
+.prod-play {
+  width: 50px;
+  height: 50px;
+  color: #c59b4a;
+  filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.6));
+}
+
+.prod-title {
+  font-family: 'Outfit', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  color: #f0ece7;
+  margin: 0 0 6px;
+  line-height: 1.3;
+}
+
+.prod-genre {
+  font-size: 12px;
+  color: #c59b4a;
+  margin: 0 0 4px;
+}
+
+.prod-year {
+  font-size: 12px;
+  color: #6b6360;
+  margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .prod-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+}
+
+@media (max-width: 640px) {
+  .prod-hero {
+    padding: 80px 6% 40px;
+  }
+
+  .prod-hero h1 {
+    font-size: 28px;
+  }
+
+  .prod-section {
+    padding: 40px 6%;
+  }
+
+  .prod-tabs {
+    gap: 8px;
+    margin-bottom: 32px;
+  }
+
+  .tab-btn {
+    padding: 6px 14px;
+    font-size: 12px;
+  }
+
+  .prod-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .prod-thumb {
+    aspect-ratio: 2 / 3;
+  }
+}

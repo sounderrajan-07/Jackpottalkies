@@ -1,0 +1,402 @@
+/* =========================================================
+   JACKPOTTAKIES — PolicyPages.css
+   Shared styles for Privacy Policy & Terms & Conditions
+   ========================================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap');
+
+/* ── Page wrapper ── */
+.policy-page {
+  background: #0a0908;
+  min-height: 100vh;
+  color: #d4ccc8;
+  font-family: 'Outfit', sans-serif;
+}
+
+/* ── Hero ── */
+.policy-hero {
+  position: relative;
+  padding: 120px 6% 70px;
+  overflow: hidden;
+  background: linear-gradient(160deg, #0f0c09 0%, #0a0908 60%, #0f0b08 100%);
+  border-bottom: 1px solid rgba(197, 155, 74, 0.1);
+}
+
+.policy-hero-glow {
+  position: absolute;
+  top: -80px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 700px;
+  height: 400px;
+  background: radial-gradient(ellipse at center, rgba(197, 155, 74, 0.08) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.policy-hero-inner {
+  position: relative;
+  z-index: 1;
+  max-width: 780px;
+}
+
+.policy-badge {
+  display: inline-block;
+  background: rgba(197, 155, 74, 0.12);
+  border: 1px solid rgba(197, 155, 74, 0.3);
+  color: #c59b4a;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  padding: 5px 14px;
+  border-radius: 30px;
+  margin-bottom: 20px;
+}
+
+.policy-hero h1 {
+  font-size: clamp(36px, 5vw, 64px);
+  font-weight: 800;
+  color: #fff;
+  line-height: 1.15;
+  margin: 0 0 16px;
+  background: linear-gradient(135deg, #ffffff 0%, #c59b4a 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.policy-subtitle {
+  font-size: 14px;
+  color: #6b6360;
+  margin: 0;
+}
+
+/* ── Layout: sidebar + content ── */
+.policy-layout {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 0;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 6% 80px;
+  align-items: start;
+}
+
+/* ── Sidebar ── */
+.policy-sidebar {
+  position: sticky;
+  top: 80px;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 14px;
+  padding: 24px 20px;
+  margin-right: 48px;
+}
+
+.sidebar-label {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #c59b4a;
+  margin: 0 0 14px;
+}
+
+.policy-sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.policy-sidebar ul li a {
+  display: block;
+  font-size: 13px;
+  color: #6b6360;
+  text-decoration: none;
+  padding: 7px 10px;
+  border-radius: 8px;
+  transition: color 0.2s, background 0.2s;
+  line-height: 1.4;
+}
+
+.policy-sidebar ul li a:hover {
+  color: #c59b4a;
+  background: rgba(197, 155, 74, 0.06);
+}
+
+/* ── Content area ── */
+.policy-content {
+  min-width: 0;
+}
+
+.policy-section {
+  scroll-margin-top: 90px;
+  margin-bottom: 8px;
+}
+
+.policy-section h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #fff;
+  margin: 0 0 16px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  line-height: 1.3;
+}
+
+.section-num {
+  font-size: 12px;
+  font-weight: 800;
+  color: #c59b4a;
+  background: rgba(197, 155, 74, 0.1);
+  border: 1px solid rgba(197, 155, 74, 0.2);
+  border-radius: 6px;
+  padding: 3px 8px;
+  flex-shrink: 0;
+  letter-spacing: 1px;
+}
+
+.policy-section p {
+  font-size: 15px;
+  color: #9e9490;
+  line-height: 1.8;
+  margin: 0 0 14px;
+}
+
+/* ── Lists ── */
+.policy-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.policy-list li {
+  font-size: 15px;
+  color: #9e9490;
+  line-height: 1.7;
+  padding-left: 22px;
+  position: relative;
+}
+
+.policy-list li::before {
+  content: '▸';
+  position: absolute;
+  left: 0;
+  color: #c59b4a;
+  font-size: 12px;
+  top: 3px;
+}
+
+.policy-list li strong {
+  color: #d4ccc8;
+}
+
+/* ── Cards grid ── */
+.policy-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin: 20px 0;
+}
+
+.policy-card {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 14px;
+  padding: 22px 20px;
+  transition: border-color 0.25s, background 0.25s, transform 0.25s;
+}
+
+.policy-card:hover {
+  border-color: rgba(197, 155, 74, 0.25);
+  background: rgba(197, 155, 74, 0.04);
+  transform: translateY(-3px);
+}
+
+.card-icon {
+  font-size: 22px;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.policy-card h4 {
+  font-size: 14px;
+  font-weight: 700;
+  color: #fff;
+  margin: 0 0 8px;
+}
+
+.policy-card p {
+  font-size: 13px;
+  color: #6b6360;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* ── Highlight box ── */
+.policy-highlight {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  background: rgba(197, 155, 74, 0.06);
+  border: 1px solid rgba(197, 155, 74, 0.2);
+  border-left: 3px solid #c59b4a;
+  border-radius: 10px;
+  padding: 18px 20px;
+  margin: 20px 0;
+}
+
+.policy-highlight > span {
+  font-size: 20px;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.policy-highlight p {
+  font-size: 14px;
+  color: #b5a898;
+  margin: 0;
+  line-height: 1.7;
+}
+
+.policy-highlight p strong {
+  color: #c59b4a;
+}
+
+/* ── Rights grid ── */
+.rights-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  margin: 20px 0;
+}
+
+.right-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  padding: 16px;
+  transition: border-color 0.2s;
+}
+
+.right-item:hover {
+  border-color: rgba(197, 155, 74, 0.2);
+}
+
+.right-item > span {
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+.right-item h5 {
+  font-size: 13px;
+  font-weight: 700;
+  color: #fff;
+  margin: 0 0 4px;
+}
+
+.right-item p {
+  font-size: 12px;
+  color: #6b6360;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* ── Contact box ── */
+.contact-box {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 14px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.contact-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 14px;
+  color: #9e9490;
+}
+
+.contact-row > span:first-child {
+  font-size: 18px;
+  width: 24px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+/* ── Divider ── */
+.policy-divider {
+  height: 1px;
+  background: rgba(255, 255, 255, 0.04);
+  margin: 40px 0;
+}
+
+/* ── Responsive ── */
+@media (max-width: 1024px) {
+  .policy-layout {
+    grid-template-columns: 1fr;
+    padding: 40px 6% 60px;
+  }
+
+  .policy-sidebar {
+    position: static;
+    margin-right: 0;
+    margin-bottom: 40px;
+  }
+
+  .policy-sidebar ul {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .policy-sidebar ul li a {
+    font-size: 12px;
+    padding: 5px 10px;
+  }
+}
+
+@media (max-width: 700px) {
+  .policy-hero {
+    padding: 100px 5% 50px;
+  }
+
+  .policy-cards,
+  .rights-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .policy-section h2 {
+    font-size: 18px;
+  }
+
+  .policy-layout {
+    padding: 30px 5% 50px;
+  }
+}
+
+@media (max-width: 480px) {
+  .policy-hero h1 {
+    font-size: 28px;
+  }
+
+  .policy-section p,
+  .policy-list li {
+    font-size: 14px;
+  }
+}
