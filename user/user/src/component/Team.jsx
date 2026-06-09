@@ -1,4 +1,6 @@
-import React, { useEffect } from 'react';
+import React, { useEffect} from 'react';
+// import React, { useEffect } from 'react';
+import { useNavigate } from 'react-router-dom';
 import Navbar from './Navbar';
 import Footer from './Footer';
 import '../style/Team.css';
@@ -34,7 +36,7 @@ export default function Team() {
   useEffect(() => {
     window.scrollTo(0, 0);
   }, []);
-
+ const navigate = useNavigate();
   const SocialIcons = () => (
     <>
       <a href="#!" className="t-soc-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
@@ -169,7 +171,7 @@ export default function Team() {
             <p>We're always excited to collaborate on amazing projects.</p>
           </div>
         </div>
-        <button className="btn-join">JOIN OUR TEAM <span>›</span></button>
+        <button className="btn-join" onClick={() => navigate("/Contact")}>JOIN OUR TEAM <span>›</span></button>
       </section>
 
       <Footer />

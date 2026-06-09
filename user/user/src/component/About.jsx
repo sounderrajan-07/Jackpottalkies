@@ -5,6 +5,8 @@ import "../style/About.css";
 import aboutImg from "../assets/hero2.png";
 
 export default function About() {
+  
+
   return (
     <div className="about-page" id="about">
       <Navbar />
@@ -22,7 +24,7 @@ export default function About() {
           </p>
           <div className="about-actions">
             <button className="btn primary">Learn Our Story</button>
-            <button className="btn ghost">Contact Us</button>
+            <button className="btn ghost" onClick={() => (window.location.hash = "contact")}>Contact Us</button>
           </div>
         </div>
 

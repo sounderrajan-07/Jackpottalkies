@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@400;600;800&display=swap');
+
+:root {
+  --bg-color: #16171d;
+  --sidebar-bg: #111216;
+  --card-bg: #1a1c23;
+  --text-primary: #f3f4f6;
+  --text-secondary: #9ca3af;
+  --accent-color: #c59b4a; /* Golden theme */
+  --accent-hover: #e0b45b;
+  --border-color: #2e303a;
+  
+  --status-published-bg: rgba(16, 185, 129, 0.1);
+  --status-published-text: #10b981;
+  --status-draft-bg: rgba(245, 158, 11, 0.1);
+  --status-draft-text: #f59e0b;
+  --status-upcoming-bg: rgba(139, 92, 246, 0.1);
+  --status-upcoming-text: #8b5cf6;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-primary);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Outfit', sans-serif;
+  color: var(--text-primary);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.icon-btn {
+  background: none;
+  border: none;
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.2s;
+}
+
+.icon-btn:hover {
+  color: var(--accent-color);
+}
