@@ -1,0 +1,193 @@
+/* =========================================================
+   JACKPOTTAKIES — Contact.css
+   ========================================================= */
+
+.contact-page {
+  background: #0d0b0b;
+  color: #e2ddd7;
+  font-family: 'Inter', 'Outfit', sans-serif;
+  min-height: 100vh;
+}
+
+/* Hero Section */
+.contact-hero {
+  padding: 100px 20px 20px;
+  text-align: center;
+  background: #080606;
+}
+.contact-hero h1 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+.contact-hero p {
+  font-size: 14px;
+  color: #d0cac3;
+}
+
+/* Contact Main Section */
+.contact-main {
+  padding: 40px 5% 100px;
+  background: #080606;
+}
+.contact-wrapper {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 80px;
+  background: #0d0b0b;
+  border-radius: 12px;
+  padding: 50px 60px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Contact Info (Left) */
+.contact-info h2 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 16px;
+  letter-spacing: 1px;
+}
+.contact-intro {
+  color: #a39c94;
+  font-size: 13px;
+  line-height: 1.6;
+  margin-bottom: 40px;
+}
+
+.c-info-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+.c-icon {
+  color: #c59b4a;
+  margin-top: 2px;
+}
+.c-icon svg {
+  width: 20px;
+  height: 20px;
+}
+.c-info-text strong {
+  display: block;
+  font-size: 14px;
+  color: #fff;
+  margin-bottom: 6px;
+}
+.c-info-text span {
+  display: block;
+  font-size: 13px;
+  color: #a39c94;
+  line-height: 1.5;
+}
+
+.c-socials-wrap {
+  margin-top: 40px;
+}
+.c-socials-wrap strong {
+  display: block;
+  font-size: 14px;
+  color: #c59b4a;
+  margin-bottom: 16px;
+}
+.c-socials {
+  display: flex;
+  gap: 12px;
+}
+.soc-circle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  color: #fff;
+  transition: transform 0.3s;
+}
+.soc-circle:hover {
+  transform: translateY(-3px);
+}
+.soc-circle svg {
+  width: 16px;
+  height: 16px;
+}
+.fb { background: #1877f2; }
+.ig { background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); }
+.tw { background: #1da1f2; }
+.yt { background: #ff0000; }
+
+/* Contact Form (Right) */
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 16px 20px;
+  border-radius: 6px;
+  color: #fff;
+  font-size: 14px;
+  font-family: inherit;
+  transition: border-color 0.3s;
+}
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: #807870;
+}
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: #c59b4a;
+}
+.contact-form textarea {
+  resize: vertical;
+}
+
+.btn-send {
+  align-self: flex-start;
+  background: #d4a373;
+  background: linear-gradient(135deg, #e3b782 0%, #c59b4a 100%);
+  color: #000;
+  font-family: 'Outfit', sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  padding: 14px 28px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: opacity 0.3s, transform 0.3s;
+}
+.btn-send:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .contact-wrapper {
+    grid-template-columns: 1fr;
+    gap: 50px;
+    padding: 40px 30px;
+  }
+}
+
+@media (max-width: 600px) {
+  .contact-wrapper {
+    padding: 30px 20px;
+  }
+  .contact-hero h1 {
+    font-size: 26px;
+  }
+}

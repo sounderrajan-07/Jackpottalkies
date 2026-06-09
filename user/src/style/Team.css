@@ -1,0 +1,431 @@
+/* =========================================================
+   JACKPOTTAKIES — Team.css
+   ========================================================= */
+
+.team-page {
+  background: #080606;
+  color: #e2ddd7;
+  font-family: 'Inter', 'Outfit', sans-serif;
+  min-height: 100vh;
+}
+
+/* Hero Section */
+.team-hero {
+  position: relative;
+  min-height: 50vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 120px 20px 60px;
+  overflow: hidden;
+}
+.team-hero-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+.team-hero-bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.3) saturate(0.8);
+}
+.team-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(8,6,6,0.2) 0%, rgba(8,6,6,1) 100%);
+}
+.team-hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 800px;
+}
+.team-title-main {
+  font-family: 'Outfit', sans-serif;
+  font-size: clamp(32px, 5vw, 48px);
+  font-weight: 800;
+  color: #fff;
+  letter-spacing: 2px;
+  margin-bottom: 16px;
+}
+.team-title-main span {
+  color: #c59b4a;
+}
+.team-hero-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+.team-hero-divider .line {
+  height: 1px;
+  width: 60px;
+  background: rgba(197, 155, 74, 0.4);
+}
+.team-hero-divider .icon {
+  color: #c59b4a;
+  font-size: 18px;
+}
+.team-hero-sub {
+  font-size: 16px;
+  color: #bdb6ad;
+  line-height: 1.6;
+}
+
+/* Section Subtitle */
+.section-subtitle {
+  font-family: 'Outfit', sans-serif;
+  font-size: 14px;
+  color: #c59b4a;
+  letter-spacing: 2px;
+  text-align: center;
+  margin-bottom: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+.section-subtitle .line {
+  height: 1px;
+  width: 40px;
+  background: rgba(197, 155, 74, 0.3);
+}
+
+/* Founder Section */
+.founder-section {
+  padding: 40px 5%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.founder-card {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  background: #0d0b0b;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  overflow: hidden;
+  max-width: 900px;
+  margin: 0 auto;
+}
+.founder-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.founder-info {
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.founder-info h2 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 26px;
+  color: #fff;
+  margin-bottom: 6px;
+  letter-spacing: 1px;
+}
+.founder-info h4 {
+  font-size: 14px;
+  color: #c59b4a;
+  font-weight: 500;
+  margin-bottom: 24px;
+  letter-spacing: 1px;
+}
+.founder-info p {
+  color: #a39c94;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+.founder-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 30px;
+  text-align: center;
+}
+.f-stat span {
+  display: block;
+  font-family: 'Outfit', sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: #c59b4a;
+}
+.f-stat small {
+  display: block;
+  font-size: 10px;
+  color: #807870;
+  margin-top: 4px;
+  white-space: pre-line;
+}
+.founder-socials {
+  display: flex;
+  gap: 12px;
+}
+.t-soc-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #a39c94;
+  transition: 0.3s;
+}
+.t-soc-icon:hover {
+  background: #c59b4a;
+  border-color: #c59b4a;
+  color: #000;
+}
+.t-soc-icon svg {
+  width: 16px;
+  height: 16px;
+}
+
+/* Core Team Section */
+.core-team-section {
+  padding: 60px 5%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+}
+.team-member-card {
+  background: #0d0b0b;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.3s, border-color 0.3s;
+}
+.team-member-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(197, 155, 74, 0.4);
+}
+.member-img {
+  width: 100%;
+  aspect-ratio: 4/5;
+  background: #111;
+}
+.member-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.member-info {
+  padding: 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.member-info h4 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 16px;
+  color: #fff;
+  margin-bottom: 4px;
+  letter-spacing: 1px;
+}
+.member-info h5 {
+  font-size: 12px;
+  color: #c59b4a;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+.member-info p {
+  font-size: 11px;
+  color: #807870;
+  line-height: 1.5;
+  margin-bottom: 16px;
+  min-height: 33px;
+}
+.member-socials {
+  display: flex;
+  gap: 10px;
+}
+
+/* Team Banner */
+.team-banner {
+  position: relative;
+  padding: 60px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-height: 250px;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  margin-bottom: 30px;
+}
+.team-banner-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+.team-banner-bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.2) saturate(0.5);
+}
+.team-banner-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, rgba(8,6,6,0.9), rgba(8,6,6,0.6), rgba(8,6,6,0.9));
+}
+.team-banner-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  text-align: left;
+}
+.team-banner .banner-icon {
+  font-size: 48px;
+  color: #c59b4a;
+}
+.team-banner h2 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 28px;
+  color: #fff;
+  margin-bottom: 8px;
+  letter-spacing: 1px;
+}
+.team-banner h2 span {
+  color: #c59b4a;
+}
+.team-banner p {
+  color: #bdb6ad;
+  font-size: 14px;
+}
+
+/* Stats Banner */
+.team-stats-banner {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto 60px;
+  padding: 0 5%;
+}
+.ts-stat {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 24px;
+  background: #0d0b0b;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+}
+.ts-icon {
+  font-size: 32px;
+  color: #c59b4a;
+}
+.ts-text span {
+  display: block;
+  font-family: 'Outfit', sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: #fff;
+}
+.ts-text small {
+  display: block;
+  font-size: 12px;
+  color: #a39c94;
+  margin-top: 4px;
+}
+
+/* Team CTA */
+.team-cta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto 80px;
+  padding: 40px 60px;
+  background: #0d0b0b;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+}
+.t-cta-left {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+.t-cta-icon {
+  font-size: 42px;
+  color: #c59b4a;
+}
+.t-cta-left h2 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 20px;
+  color: #fff;
+  margin-bottom: 6px;
+}
+.t-cta-left p {
+  color: #a39c94;
+  font-size: 14px;
+}
+.btn-join {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background: transparent;
+  color: #c59b4a;
+  border: 1px solid #c59b4a;
+  padding: 14px 28px;
+  font-size: 14px;
+  font-family: 'Outfit', sans-serif;
+  font-weight: 600;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: 0.3s;
+  border-radius: 4px;
+}
+.btn-join:hover {
+  background: #c59b4a;
+  color: #000;
+}
+.btn-join span {
+  font-size: 18px;
+  line-height: 1;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .team-grid { grid-template-columns: repeat(4, 1fr); }
+  .founder-info { padding: 30px; }
+}
+
+@media (max-width: 900px) {
+  .team-grid { grid-template-columns: repeat(3, 1fr); }
+  .founder-card { grid-template-columns: 1fr; }
+  .founder-img { aspect-ratio: 16/9; }
+  .founder-img img { object-position: top; }
+  
+  .team-stats-banner { grid-template-columns: repeat(2, 1fr); }
+  .team-cta { flex-direction: column; text-align: center; gap: 30px; padding: 40px 30px; }
+  .t-cta-left { flex-direction: column; text-align: center; }
+  .team-banner-content { flex-direction: column; text-align: center; }
+}
+
+@media (max-width: 600px) {
+  .team-grid { grid-template-columns: repeat(2, 1fr); }
+  .founder-stats { grid-template-columns: repeat(2, 1fr); gap: 20px; }
+  .team-stats-banner { grid-template-columns: 1fr; }
+  .team-title-main { font-size: 28px; }
+}
+
+@media (max-width: 400px) {
+  .team-grid { grid-template-columns: 1fr; }
+}
